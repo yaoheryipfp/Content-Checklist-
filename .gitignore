@@ -1,0 +1,18 @@
+# Python virtual environment (recreated automatically by the launchers)
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Generated output files
+Upload_Validation_*.xlsx
+*.xlsx
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editor
+.vscode/
+.idea/
